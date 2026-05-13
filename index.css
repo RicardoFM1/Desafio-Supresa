@@ -1,0 +1,53 @@
+*{
+    overflow: hidden;
+}
+
+.main {
+   display: flex;
+    height: 100vh;
+    width: 100vw;
+    justify-content: center;
+    align-items: center;
+}
+
+.cartas{
+    background-color: rgb(179, 179, 179);
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 200px;
+}
+
+.carta{
+    background-color: bisque;
+    padding: 50px;
+    margin: 20px;
+}
+
+.divisao{
+    display: flex;
+    flex-direction: column;
+    
+    justify-content: space-between;
+}
+
+.escondido {
+    display: none;
+}
+
+.espacamento {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.amostra {
+    display: flex;
+}
+
+.btnVirar {
+    background-color: aqua;
+    border-radius: 10px;
+    padding: 10px;
+    cursor: pointer;
+}
